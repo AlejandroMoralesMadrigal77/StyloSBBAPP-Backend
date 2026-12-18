@@ -3,7 +3,7 @@
 API REST desarrollada con **Java** y **Spring Boot** para la gestión y reserva de citas de un salón de peluquería (**StyloSBB**), conectada a una base de datos **MySQL**. Proyecto desarrollado para **2º DAM**.
 
 Este repositorio corresponde al **servidor (backend)**. La aplicación móvil se encuentra en:
-- **Frontend (Android):** https://github.com/AlejandroMoralesMadrigal77/StyloSBBAPP-Frontend *(ajusta el nombre si usaste otro)*
+- **Frontend (Android):** https://github.com/AlejandroMoralesMadrigal77/StyloSBBAPP-FRONTEND 
 
 ---
 
@@ -20,9 +20,9 @@ Este repositorio corresponde al **servidor (backend)**. La aplicación móvil se
 
 ## Tecnologías utilizadas
 
-- **Lenguaje:** Java `[ej. 17 / 21]`
-- **Framework:** Spring Boot `[versión]` (Spring Web / Spring Data JPA)
-- **Base de datos:** MySQL `[versión]`
+- **Lenguaje:** Java 
+- **Framework:** Spring Boot (Spring Web / Spring Data JPA)
+- **Base de datos:** MySQL 
 - **IDE:** IntelliJ IDEA
 - **Gestor de dependencias:** `[Maven / Gradle]`
 
