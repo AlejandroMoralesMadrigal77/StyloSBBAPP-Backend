@@ -1,7 +1,6 @@
 package org.example.stylosbbapp.repository;
 
 
-import org.example.stylosbbapp.dto.CitaDTO;
 import org.example.stylosbbapp.model.Cita;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
@@ -14,5 +13,7 @@ import java.util.List;
 public interface CitaRepository extends JpaRepository<Cita,Long>{
     List<Cita> findCitaByFecha(LocalDate fecha);
 
-    List<Cita> findByHora(LocalTime hora);
+    boolean existsByFechaAndHora(LocalDate fecha, LocalTime hora);
+    List<Cita> findByUsuarioIdUsuario(Long idUsuario);
+   List<Cita> findByUsuarioIdUsuarioOrderByFechaAscHoraAsc(Long idUsuario);
 }

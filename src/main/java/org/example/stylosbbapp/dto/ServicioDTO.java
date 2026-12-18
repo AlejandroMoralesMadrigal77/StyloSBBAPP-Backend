@@ -8,5 +8,6 @@ public class ServicioDTO {
     private String descripcion;
     private double precio;
     private int duracionMinutos;
+    private Long idServicio;
 
 }
